@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:1e1b4b,100:0ea5e9&text=RIYAJ%20KAFARDEEN&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Laravel%20%C2%B7%20FilamentPHP%20%C2%B7%20React&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Riyaj Kafardeen banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:1e1b4b,100:0ea5e9&text=RIYAJ%20KAFARDEEN&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=Forward%20Deployed%20Engineer%20%C2%B7%20Laravel%20%C2%B7%20React%20%C2%B7%20AI&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Riyaj Kafardeen banner" />
 
-<a href="https://riyajkm.me"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=640&height=45&lines=%3E+Senior+PHP+%2F+Laravel+Engineer+%E2%80%94+4%2B+years+in+production;%3E+Founder+%40+IT+Starter+%C2%B7+Creator+of+BillBook.lk;%3E+70%2B+projects+shipped+for+Sri+Lanka%2C+UK+%26+Australia;%3E+Open+to+full-time+roles+%E2%80%94+Remote+%2F+Dubai" alt="Typing intro" /></a>
+<a href="https://riyajkm.me"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=640&height=45&lines=%3E+Forward+Deployed+Engineer%3A+Laravel%2C+React%2C+AI;%3E+I+join+your+team%2C+build+with+you%2C+stay+after+launch;%3E+6%2B+years+%C2%B7+70%2B+projects+%C2%B7+UK%2C+UAE%2C+Australia%2C+Sri+Lanka;%3E+Open+to+forward+deployed+engineering+roles" alt="Typing intro" /></a>
 
 <a href="https://github.com/riyajkm"><img src="https://komarev.com/ghpvc/?username=riyajkm&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" /></a>
 <a href="https://riyajkm.me"><img src="https://img.shields.io/badge/PORTFOLIO-riyajkm.me-22d3ee?style=for-the-badge&labelColor=0f172a&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/riyajkm/"><img src="https://img.shields.io/badge/LINKEDIN-riyajkm-0A66C2?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:riyajkafar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-riyajkafar%40gmail.com-EA4335?style=for-the-badge&labelColor=0f172a&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<a href="mailto:riyajkafar@gmail.com?subject=Opportunity%20for%20Riyaj"><img src="https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO_WORK-Full--time_%C2%B7_Remote_%C2%B7_Relocation_to_Dubai-16a34a?style=for-the-badge&labelColor=0f172a" alt="Open to work" /></a>
-<img src="https://img.shields.io/badge/%F0%9F%93%8D-Colombo%2C_Sri_Lanka_%C2%B7_UTC%2B5%3A30-7c3aed?style=for-the-badge&labelColor=0f172a" alt="Location" />
+<a href="mailto:riyajkafar@gmail.com?subject=Forward%20deployed%20engineering%20role"><img src="https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO_WORK-Forward_Deployed_Engineer_roles_%C2%B7_Remote-16a34a?style=for-the-badge&labelColor=0f172a" alt="Open to work" /></a>
+<img src="https://img.shields.io/badge/%F0%9F%93%8D-Anuradhapura%2C_Sri_Lanka_%C2%B7_UTC%2B5%3A30-7c3aed?style=for-the-badge&labelColor=0f172a" alt="Location" />
 
 </div>
 
@@ -27,17 +27,17 @@
 
 final class RiyajKafardeen extends SoftwareEngineer
 {
-    public string $role       = 'Senior Laravel & FilamentPHP Engineer';
-    public string $location   = 'Colombo, Sri Lanka 🇱🇰';
-    public int    $experience = 4; // years in production
+    public string $role       = 'Forward Deployed Engineer';
+    public string $location   = 'Anuradhapura, Sri Lanka 🇱🇰';
+    public int    $experience = 6; // years shipping
     public array  $core       = ['PHP 8+', 'Laravel', 'FilamentPHP',
-                                 'Livewire', 'Inertia.js', 'React', 'MySQL'];
-    public array  $founded    = ['IT Starter (Pvt) Ltd', 'BillBook.lk'];
-    public string $status     = 'open-to-work';
+                                 'React', 'Inertia.js', 'Next.js', 'Claude API'];
+    public array  $founded    = ['IT Starter', 'BillBook', 'Recall'];
+    public string $status     = 'open to forward deployed roles';
 
-    public function build(Idea $idea): Product
+    public function deploy(Team $team, Problem $problem): System
     {
-        return $this->plan($idea)->design()->ship()->maintain();
+        return $this->listen($team, $problem)->build()->ship()->own();
     }
 }
 ```
@@ -51,7 +51,9 @@ final class RiyajKafardeen extends SoftwareEngineer
 
 <br/>
 
-I build and run **production PHP / Laravel systems** for clients in Australia, the UK and Sri Lanka: portals, CRMs, ERPs, SaaS and e-commerce. I care about data integrity, clean integrations and reliability, and I have led engineering teams and founded a consultancy that has delivered **70+ projects**.
+Forward deployed engineer and founder with **6+ years** shipping web platforms for clients in the UK, the UAE, Australia and Sri Lanka. I work with the people who have the problem, build the system in Laravel, FilamentPHP and React, and **own it after launch**. I have led a team of five and run my own products: BillBook, Recall and SalahLK.
+
+🟢 **Open to forward deployed engineering roles.** [See my résumé](https://riyajkm.me/resume)
 
 </td>
 </tr>
@@ -59,9 +61,9 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 
 <div align="center">
 
-| 🕒 **4+ yrs** | 📦 **70+** | 🏪 **2,300+** | 🌍 **9** | 👥 **5** |
+| 🕒 **6+ yrs** | 📦 **70+** | 🤝 **60+** | 🛰️ **4** | ▶️ **7.7K** |
 |:--:|:--:|:--:|:--:|:--:|
-| production Laravel | projects delivered | businesses on BillBook.lk | countries served by a platform I built on | developers led |
+| shipping | projects delivered | clients | products of my own | YouTube subscribers |
 
 </div>
 
@@ -71,7 +73,9 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 
 | Role | Company | Period |
 |:--|:--|:--|
-| 🇦🇺 **Senior Laravel & FilamentPHP Developer** (Contract) | Asmorphic Pty Ltd, Australia (Remote) | Sep 2025 – Sep 2026 |
+| 🇱🇰 **Senior Laravel Developer** (placed with Essential Building Group since Oct 2026) | WebCo Talent (Remote) | Sep 2025 – Present |
+| 🇦🇺 **Senior FilamentPHP & Laravel Developer** (placed via WebCo Talent) | Asmorphic Pty Ltd, Australia (Remote) | Sep 2025 – Aug 2026 |
+| 🇱🇰 **Founder** | Recall, Sri Lanka | Jan 2025 – Present |
 | 🇱🇰 **Founder & Technical Lead** | IT Starter (Pvt) Ltd, Sri Lanka | Mar 2023 – Present |
 | 🇬🇧 **Software Engineer → Senior Software Engineer** | LevelWeb, UK (Remote) | Mar 2024 – Sep 2025 |
 | 🇱🇰 **Software Engineer** | Shield Technologies (Pvt) Ltd | Mar 2023 – Feb 2024 |
@@ -82,6 +86,7 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 <br/>
 
 - **Asmorphic**: Laravel + FilamentPHP portals for telecom reseller ordering and provisioning; REST / SOAP and payment-gateway integrations; data models covering 50,000+ products.
+- **Recall**: exam-prep platform with past papers, timed mocks and an AI content engine on Claude producing trilingual question banks. Laravel, React, Inertia.
 - **IT Starter**: founded the consultancy, launched [BillBook.lk](https://billbook.lk), delivered the Dina Ali real estate website and a custom real estate CRM, led a five-person team.
 - **LevelWeb**: promoted to Senior within three months; led five developers on ERP and student-management systems; UK awarding-body platform used in nine countries by 1,500+ students monthly.
 - **Shield Technologies**: enterprise solutions on the TALL stack and Inertia.js; APIs with React and Node.js.
@@ -97,6 +102,10 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 <img src="https://img.shields.io/badge/2%2C300%2B-sellers-0f172a?style=flat-square&labelColor=16a34a" alt="2,300+ sellers" />
 <img src="https://img.shields.io/badge/32k%2B-daily_transactions-0f172a?style=flat-square&labelColor=0ea5e9" alt="32k+ daily transactions" />
 <img src="https://img.shields.io/badge/12B%2B_LKR-processed-0f172a?style=flat-square&labelColor=7c3aed" alt="12B+ LKR processed" />
+
+**🎓 [Recall](https://recall.lk)** · Exam preparation for Sri Lankan O/L and A/L students: past papers, worked solutions, timed mocks, trilingual AI question banks.
+
+**🕌 [SalahLK](https://github.com/riyajkm/salah-tv)** · Free, open-source Android TV app showing mosque prayer times for Sri Lanka.
 
 **🏢 [IT Starter (Pvt) Ltd](https://github.com/itstarter)** · Software consultancy and product studio founded in 2023. 70+ projects across real estate, e-commerce, education, automotive and SaaS.
 
@@ -128,6 +137,9 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude API" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -186,6 +198,7 @@ Free tools I build and show in my Tamil tech series on <a href="https://www.yout
 <a href="https://riyajkm.me"><img src="https://img.shields.io/badge/🌐_Portfolio-riyajkm.me-22d3ee?style=for-the-badge&labelColor=0f172a" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/riyajkm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:riyajkafar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.youtube.com/@MrMediaLk"><img src="https://img.shields.io/badge/YouTube-Mr_Media_Lk-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Mr Media Lk" /></a>
 <a href="https://www.youtube.com/@riyaj-km"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.instagram.com/riyajkm/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://facebook.com/riyajkm"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
