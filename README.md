@@ -147,10 +147,14 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 
 <div align="center">
 
+Free tools I build and show in my Tamil tech series on <a href="https://www.youtube.com/@riyaj-km">YouTube</a>.
+
+<a href="https://github.com/riyajkm/keep-rolling"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=keep-rolling&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="keep-rolling" /></a>
+<a href="https://github.com/riyajkm/display-control"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=display-control&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="display-control" /></a>
+<a href="https://github.com/riyajkm/friend-labels-ext"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=friend-labels-ext&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="friend-labels-ext" /></a>
 <a href="https://github.com/riyajkm/salah-tv"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=salah-tv&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="salah-tv" /></a>
-<a href="https://github.com/riyajkm/filament-learn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=filament-learn&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="filament-learn" /></a>
-<a href="https://github.com/riyajkm/laravel-react-spatie-learn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=laravel-react-spatie-learn&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="laravel-react-spatie-learn" /></a>
-<a href="https://github.com/riyajkm/student-rfid"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=student-rfid&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="student-rfid" /></a>
+<a href="https://github.com/riyajkm/cwp-vault"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=cwp-vault&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="cwp-vault" /></a>
+<a href="https://github.com/riyajkm/cwp-forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=riyajkm&repo=cwp-forge&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=22d3ee&icon_color=7c3aed" alt="cwp-forge" /></a>
 
 </div>
 
@@ -185,7 +189,7 @@ I build and run **production PHP / Laravel systems** for clients in Australia, t
 <a href="https://www.youtube.com/@riyaj-km"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.instagram.com/riyajkm/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://facebook.com/riyajkm"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.tiktok.com/@riyajkaf"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.tiktok.com/@riyajkm.me"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 
 <br/>
 
